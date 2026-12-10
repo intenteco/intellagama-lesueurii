@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.12862999737262726,
+      0.10040999948978424,
+      0.2839600145816803
+    ],
+    "bounds_min": [
+      -0.12862999737262726,
+      0.00107999995816499,
+      -0.5550000071525574
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 1.246161699295044,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.05074499920010567,
+      -0.13551999628543854
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 26,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 1.246161699295044,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 13608,
+    "vertex_count": 6912,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 220672,
+    "path": "\\\\?\\C:\\github\\eco-intent\\intellagama-lesueurii\\dist\\intellagama-lesueurii.10d",
+    "sha256": "bd8f1039df4e84ad466078d937a61d7394905cdb407b45f3f1c2cc3633c06b57"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 122191,
+      "camera_distance_applied": 1.246161699295044,
+      "camera_distance_requested": 1.246161699295044,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.05074499920010567,
+        -0.13551999628543854
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "9b9cfa73dbbb21d702beb100325605892a88fc7a5ad0f1e258f4e08953b375d0",
+      "width": 2048
+    },
+    {
+      "bytes": 120803,
+      "camera_distance_applied": 1.246161699295044,
+      "camera_distance_requested": 1.246161699295044,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.05074499920010567,
+        -0.13551999628543854
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "92e9a7645ea3098c0ff1dda637a2280e05b3ee0e7ab945f6b470bd9611b428e7",
+      "width": 2048
+    },
+    {
+      "bytes": 114081,
+      "camera_distance_applied": 1.246161699295044,
+      "camera_distance_requested": 1.246161699295044,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.05074499920010567,
+        -0.13551999628543854
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "d1a7944da94eb65eb563b0d8e9df3a5890a7bd8dc500a58c445ed303f80c7140",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-24",
+  "slug": "intellagama-lesueurii",
+  "inspected_by_generator": false
+}
